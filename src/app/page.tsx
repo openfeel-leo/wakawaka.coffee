@@ -1,189 +1,203 @@
 import Image from "next/image";
 
-const menuItems = [
+const tokenSteps = [
   {
-    name: "Waka House Blend",
-    note: "Chocolate, toasted nut, orange peel",
-    price: "$18",
+    label: "01",
+    title: "Brew the meme",
+    body: "WakaWaka starts as a high-caffeine coffee character with a loud green signal and a very unserious face.",
   },
   {
-    name: "Morning Filter",
-    note: "Seasonal single-origin drip coffee",
-    price: "$6",
+    label: "02",
+    title: "Launch on Solana",
+    body: "The token is planned for Solana, built for fast community movement and low-friction coffee-fueled chaos.",
   },
   {
-    name: "Cold Bloom",
-    note: "Slow-steeped, clean, lightly sweet",
-    price: "$7",
+    label: "03",
+    title: "Grow the cafe",
+    body: "Website, socials, merch, coffee drops, and community rituals can all orbit the same strange little cup.",
   },
 ];
 
-const features = [
-  "Small-batch roasted beans",
-  "Direct trade sourcing",
-  "Brew guides for every bag",
-  "Local pickup and fresh delivery",
-];
+const vibes = ["coffee", "solana", "meme", "community", "no sleep"];
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#f8f4ec] text-[#1f1a17]">
-      <header className="sticky top-0 z-20 border-b border-black/10 bg-[#f8f4ec]/90 backdrop-blur">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-          <a className="text-lg font-semibold tracking-[0.14em]" href="#">
-            WAKAWAKA
-          </a>
-          <div className="hidden items-center gap-7 text-sm font-medium text-[#4f463f] sm:flex">
-            <a href="#coffee">Coffee</a>
-            <a href="#menu">Menu</a>
-            <a href="#visit">Visit</a>
-          </div>
+    <main className="min-h-screen overflow-hidden bg-[#55dd58] text-[#050505]">
+      <header className="sticky top-0 z-30 border-b-[3px] border-black bg-[#55dd58]/92 backdrop-blur">
+        <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
           <a
-            className="rounded-full bg-[#1f1a17] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#3d312a]"
-            href="mailto:hello@wakawaka.coffee"
+            className="rounded-full border-[3px] border-black bg-white px-4 py-2 text-base font-black uppercase tracking-[0.08em] shadow-[4px_4px_0_#000]"
+            href="#top"
           >
-            Say hello
+            WakaWaka
+          </a>
+          <div className="hidden items-center gap-3 text-sm font-black uppercase md:flex">
+            <a className="nav-chip pop-hover" href="#token">
+              Token
+            </a>
+            <a className="nav-chip pop-hover" href="#roadmap">
+              Roadmap
+            </a>
+            <a className="nav-chip pop-hover" href="#community">
+              Community
+            </a>
+          </div>
+          <a className="button-pop pop-hover bg-black text-[#55ff5f]" href="#community">
+            Join soon
           </a>
         </nav>
       </header>
 
-      <section className="relative overflow-hidden">
-        <div className="mx-auto grid min-h-[calc(100svh-73px)] max-w-7xl items-center gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[0.95fr_1.05fr] lg:py-20">
-          <div className="max-w-2xl">
-            <p className="mb-5 text-sm font-semibold uppercase tracking-[0.24em] text-[#8a4d2a]">
-              Specialty coffee for brighter mornings
+      <section id="top" className="relative">
+        <div className="absolute left-[-120px] top-24 h-72 w-72 rounded-full border-[24px] border-black/10" />
+        <div className="absolute bottom-[-80px] right-[-80px] h-56 w-56 rotate-12 rounded-[36px] border-[18px] border-black/10" />
+
+        <div className="mx-auto grid min-h-[calc(100svh-69px)] max-w-7xl items-center gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[0.92fr_1.08fr] lg:py-14">
+          <div className="relative z-10">
+            <div className="mb-6 flex flex-wrap gap-2">
+              {vibes.map((vibe) => (
+                <span className="tag" key={vibe}>
+                  #{vibe}
+                </span>
+              ))}
+            </div>
+
+            <p className="mb-4 max-w-max -rotate-1 border-[3px] border-black bg-[#f5ff38] px-4 py-2 text-sm font-black uppercase tracking-[0.18em] shadow-[5px_5px_0_#000]">
+              coffee coin loading on solana
             </p>
-            <h1 className="text-5xl font-semibold leading-[1.02] tracking-normal text-[#17120f] sm:text-6xl lg:text-7xl">
-              WakaWaka Coffee
+            <h1 className="max-w-3xl text-[clamp(3.7rem,9.5vw,8rem)] font-black leading-[0.88] tracking-normal">
+              WAKA
+              <br />
+              WAKA
+              <br />
+              COFFEE
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-[#5f534b]">
-              Fresh roasted coffee, thoughtful brewing, and a warm everyday
-              ritual from wakawaka.coffee.
+            <p className="mt-6 max-w-2xl border-l-[6px] border-black pl-5 text-xl font-bold leading-8 sm:text-2xl">
+              A caffeinated meme cafe for Solana. No sleepy roadmap, no beige
+              startup voice, just a green signal for people who like coffee,
+              weird drawings, and internet culture.
             </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <a
-                className="rounded-full bg-[#17624a] px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#104937]"
-                href="#menu"
-              >
-                View menu
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a className="button-pop pop-hover bg-[#f5ff38] text-black" href="#token">
+                Read the brew
               </a>
-              <a
-                className="rounded-full border border-[#1f1a17]/25 px-6 py-3 text-center text-sm font-semibold text-[#1f1a17] transition hover:border-[#1f1a17] hover:bg-white/55"
-                href="#coffee"
-              >
-                Explore beans
+              <a className="button-pop pop-hover bg-white text-black" href="#roadmap">
+                See roadmap
               </a>
             </div>
           </div>
 
-          <div className="relative min-h-[420px] overflow-hidden rounded-[8px] shadow-2xl shadow-black/20">
-            <Image
-              src="/images/wakawaka-coffee-hero.png"
-              alt="A warm coffee bar scene with a cup of coffee and roasted beans"
-              fill
-              priority
-              sizes="(min-width: 1024px) 52vw, 100vw"
-              className="object-cover"
-            />
+          <div className="relative z-10">
+            <div className="absolute -left-5 -top-5 hidden rotate-[-10deg] border-[3px] border-black bg-[#f5ff38] px-5 py-2 text-xl font-black shadow-[5px_5px_0_#000] sm:block">
+              WAKA?
+            </div>
+            <div className="hero-frame relative aspect-[3000/1397] overflow-hidden border-[5px] border-black bg-[#4fdc55] shadow-[14px_14px_0_#000]">
+              <Image
+                src="/images/wakawaka.png"
+                alt="WakaWaka hand drawn characters on a bright green background"
+                fill
+                priority
+                sizes="(min-width: 1024px) 56vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="mx-auto mt-5 max-w-xl rounded-full border-[3px] border-black bg-white px-5 py-3 text-center text-sm font-black uppercase shadow-[6px_6px_0_#000]">
+              mascot energy: confused, over-caffeinated, chain-aware
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="coffee" className="bg-white py-20">
-        <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr]">
+      <section id="token" className="border-y-[5px] border-black bg-black py-16 text-white">
+        <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#17624a]">
-              Our coffee
-            </p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-normal sm:text-4xl">
-              Roasted for clarity, balance, and easy repeat cups.
+            <p className="kicker bg-[#55ff5f] text-black">The token idea</p>
+            <h2 className="mt-5 text-4xl font-black leading-none sm:text-6xl">
+              Coffee culture, but make it on-chain.
             </h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
-            {features.map((feature) => (
-              <div
-                className="rounded-[8px] border border-black/10 bg-[#fbfaf7] p-6"
-                key={feature}
-              >
-                <p className="text-lg font-semibold">{feature}</p>
-                <p className="mt-3 leading-7 text-[#665b52]">
-                  Built for home brewers and cafe regulars who want coffee that
-                  tastes alive without feeling complicated.
-                </p>
-              </div>
-            ))}
+            <div className="card-pop bg-[#55dd58] text-black">
+              <h3 className="card-title">Symbol</h3>
+              <p className="card-body">$WAKA, $COFFEE, or whatever the community finally screams the loudest.</p>
+            </div>
+            <div className="card-pop bg-white text-black">
+              <h3 className="card-title">Chain</h3>
+              <p className="card-body">Planned for Solana, with details published before launch.</p>
+            </div>
+            <div className="card-pop bg-[#f5ff38] text-black">
+              <h3 className="card-title">Utility mood</h3>
+              <p className="card-body">Community, merch experiments, coffee drops, meme rituals, and cafe lore.</p>
+            </div>
+            <div className="card-pop bg-[#ff7ad9] text-black">
+              <h3 className="card-title">No promise</h3>
+              <p className="card-body">This is culture-first. No guarantees, no yield talk, no magic beans.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="menu" className="bg-[#102820] py-20 text-white">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+      <section id="roadmap" className="bg-[#f5ff38] py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#f3b56b]">
-                Cafe menu
-              </p>
-              <h2 className="mt-4 text-3xl font-semibold tracking-normal sm:text-4xl">
-                Simple, seasonal, brewed well.
+              <p className="kicker bg-white text-black">Roadmap</p>
+              <h2 className="mt-5 max-w-3xl text-4xl font-black leading-none sm:text-6xl">
+                Brew first. Launch clean. Keep it weird.
               </h2>
             </div>
-            <p className="max-w-md leading-7 text-white/72">
-              A starting menu for launch. Swap these items as the cafe or online
-              shop becomes more concrete.
+            <p className="max-w-md text-lg font-bold leading-7">
+              The current page is a launch shell. Contract address, socials, and
+              token details can drop in when they are finalized.
             </p>
           </div>
 
-          <div className="mt-10 divide-y divide-white/14 border-y border-white/14">
-            {menuItems.map((item) => (
-              <div
-                className="grid gap-3 py-6 sm:grid-cols-[1fr_auto] sm:items-center"
-                key={item.name}
-              >
-                <div>
-                  <h3 className="text-xl font-semibold">{item.name}</h3>
-                  <p className="mt-2 text-white/70">{item.note}</p>
-                </div>
-                <p className="text-lg font-semibold text-[#f3b56b]">
-                  {item.price}
-                </p>
-              </div>
+          <div className="mt-10 grid gap-5 lg:grid-cols-3">
+            {tokenSteps.map((step) => (
+              <article className="card-pop bg-[#55dd58]" key={step.label}>
+                <span className="mb-7 inline-flex h-14 w-14 items-center justify-center rounded-full border-[3px] border-black bg-white text-xl font-black">
+                  {step.label}
+                </span>
+                <h3 className="card-title">{step.title}</h3>
+                <p className="card-body">{step.body}</p>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section id="visit" className="bg-[#f8f4ec] py-20">
-        <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-2">
+      <section id="community" className="bg-white py-16">
+        <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_0.9fr] lg:items-center">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#8a4d2a]">
-              Launch ready
-            </p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-normal sm:text-4xl">
-              A clean foundation for your Vercel launch.
+            <p className="kicker bg-[#55dd58] text-black">Community</p>
+            <h2 className="mt-5 text-4xl font-black leading-none sm:text-6xl">
+              The cafe is not open yet. The counter is being built.
             </h2>
-          </div>
-          <div className="rounded-[8px] bg-white p-7 shadow-sm shadow-black/5">
-            <p className="leading-8 text-[#5f534b]">
-              Connect this repository to Vercel, add the domain
-              wakawaka.coffee, and update the contact links, menu, and pickup
-              details as the brand becomes final.
+            <p className="mt-6 max-w-2xl text-xl font-bold leading-8">
+              Add your X, Telegram, Discord, token address, and chart links
+              here when they exist. For now, this page gives WakaWaka a clear
+              identity before the Solana launch.
             </p>
-            <a
-              className="mt-7 inline-flex rounded-full bg-[#1f1a17] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#3d312a]"
-              href="mailto:hello@wakawaka.coffee"
-            >
-              hello@wakawaka.coffee
-            </a>
+          </div>
+          <div className="rotate-1 border-[5px] border-black bg-[#55dd58] p-6 shadow-[14px_14px_0_#000]">
+            <p className="text-sm font-black uppercase tracking-[0.18em]">
+              launch checklist
+            </p>
+            <ul className="mt-5 space-y-4 text-xl font-black">
+              <li>Contract: coming soon</li>
+              <li>Chart: coming soon</li>
+              <li>X / Telegram: coming soon</li>
+              <li>Coffee drops: brewing</li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <footer className="border-t border-black/10 bg-[#17120f] px-5 py-8 text-white sm:px-8">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 sm:flex-row sm:items-center">
-          <p className="font-semibold tracking-[0.14em]">WAKAWAKA COFFEE</p>
-          <p className="text-sm text-white/60">
-            wakawaka.coffee - fresh coffee, roasted with care.
-          </p>
+      <footer className="border-t-[5px] border-black bg-[#050505] px-4 py-8 text-[#55ff5f] sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 text-sm font-black uppercase tracking-[0.12em] sm:flex-row">
+          <p>WakaWaka Coffee</p>
+          <p>wakawaka.coffee - caffeine, memes, solana</p>
         </div>
       </footer>
     </main>
