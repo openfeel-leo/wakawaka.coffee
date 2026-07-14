@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.wakawaka.coffee"),
-  title: "WakaWaka Coffee",
+  title: "WakaWaka Coffee | WAKAWAKA",
   description:
-    "A caffeinated coffee meme community preparing for a Solana token launch.",
+    "Official WakaWaka Coffee site. WAKAWAKA is a caffeinated Solana meme token.",
   openGraph: {
-    title: "WakaWaka Coffee",
+    title: "WakaWaka Coffee | WAKAWAKA",
     description:
-      "A caffeinated coffee meme community preparing for a Solana token launch.",
+      "Official WakaWaka Coffee site. WAKAWAKA is a caffeinated Solana meme token.",
     url: "https://www.wakawaka.coffee",
     siteName: "WakaWaka Coffee",
     images: [

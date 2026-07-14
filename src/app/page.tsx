@@ -1,24 +1,27 @@
 import Image from "next/image";
 
+const tokenAddress = "waka9EpX66KokDMYiNWVkcrh6jtZCBgprkVKvJa72td";
+const twitterUrl = "https://x.com/wakawakacoffee";
+
 const tokenSteps = [
   {
     label: "01",
-    title: "Brew the meme",
-    body: "WakaWaka starts as a high-caffeine coffee character with a loud green signal and a very unserious face.",
+    title: "Meet WakaWaka",
+    body: "A loud green coffee meme built around one over-caffeinated mascot and a community that refuses to stay quiet.",
   },
   {
     label: "02",
-    title: "Launch on Solana",
-    body: "The token is planned for Solana, built for fast community movement and low-friction coffee-fueled chaos.",
+    title: "Find the token",
+    body: "WAKAWAKA lives on Solana. Always verify the official contract address before trading.",
   },
   {
     label: "03",
     title: "Grow the cafe",
-    body: "Website, socials, merch, coffee drops, and community rituals can all orbit the same strange little cup.",
+    body: "Memes, coffee rituals, community posts, and strange little cafe lore keep the WakaWaka signal alive.",
   },
 ];
 
-const vibes = ["coffee", "solana", "meme", "community", "no sleep"];
+const vibes = ["coffee", "solana", "meme", "wakawaka", "community"];
 
 export default function Home() {
   return (
@@ -36,14 +39,19 @@ export default function Home() {
               Token
             </a>
             <a className="nav-chip pop-hover" href="#roadmap">
-              Roadmap
+              Cafe Plan
             </a>
             <a className="nav-chip pop-hover" href="#community">
-              Community
+              Official Links
             </a>
           </div>
-          <a className="button-pop pop-hover bg-black text-[#55ff5f]" href="#community">
-            Join soon
+          <a
+            className="button-pop pop-hover bg-black text-[#55ff5f]"
+            href={twitterUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Follow X
           </a>
         </nav>
       </header>
@@ -63,7 +71,7 @@ export default function Home() {
             </div>
 
             <p className="mb-4 max-w-max -rotate-1 border-[3px] border-black bg-[#f5ff38] px-4 py-2 text-sm font-black uppercase tracking-[0.18em] shadow-[5px_5px_0_#000]">
-              coffee coin loading on solana
+              $WAKAWAKA on solana
             </p>
             <h1 className="max-w-3xl text-[clamp(3.7rem,9.5vw,8rem)] font-black leading-[0.88] tracking-normal">
               WAKA
@@ -73,17 +81,18 @@ export default function Home() {
               COFFEE
             </h1>
             <p className="mt-6 max-w-2xl border-l-[6px] border-black pl-5 text-xl font-bold leading-8 sm:text-2xl">
-              A caffeinated meme cafe for Solana. No sleepy roadmap, no beige
-              startup voice, just a green signal for people who like coffee,
-              weird drawings, and internet culture.
+              A caffeinated Solana meme cafe powered by coffee, weird drawings,
+              and the loud green WakaWaka signal.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a className="button-pop pop-hover bg-[#f5ff38] text-black" href="#token">
-                Read the brew
+                View token
               </a>
-              <a className="button-pop pop-hover bg-white text-black" href="#roadmap">
-                See roadmap
+              <a className="button-pop pop-hover bg-white text-black" href={twitterUrl}
+                target="_blank"
+                rel="noreferrer">
+                Join community
               </a>
             </div>
           </div>
@@ -103,7 +112,7 @@ export default function Home() {
               />
             </div>
             <div className="mx-auto mt-5 max-w-xl rounded-full border-[3px] border-black bg-white px-5 py-3 text-center text-sm font-black uppercase shadow-[6px_6px_0_#000]">
-              mascot energy: confused, over-caffeinated, chain-aware
+              official token: WAKAWAKA on Solana
             </div>
           </div>
         </div>
@@ -112,27 +121,27 @@ export default function Home() {
       <section id="token" className="border-y-[5px] border-black bg-black py-16 text-white">
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <p className="kicker bg-[#55ff5f] text-black">The token idea</p>
+            <p className="kicker bg-[#55ff5f] text-black">Token</p>
             <h2 className="mt-5 text-4xl font-black leading-none sm:text-6xl">
-              Coffee culture, but make it on-chain.
+              WakaWaka Coffee is live on Solana.
             </h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="card-pop bg-[#55dd58] text-black">
               <h3 className="card-title">Symbol</h3>
-              <p className="card-body">$WAKA, $COFFEE, or whatever the community finally screams the loudest.</p>
+              <p className="card-body">WAKAWAKA</p>
             </div>
             <div className="card-pop bg-white text-black">
               <h3 className="card-title">Chain</h3>
-              <p className="card-body">Planned for Solana, with details published before launch.</p>
+              <p className="card-body">Solana</p>
             </div>
             <div className="card-pop bg-[#f5ff38] text-black">
-              <h3 className="card-title">Utility mood</h3>
-              <p className="card-body">Community, merch experiments, coffee drops, meme rituals, and cafe lore.</p>
+              <h3 className="card-title">Contract</h3>
+              <p className="card-body break-all font-mono text-sm">{tokenAddress}</p>
             </div>
             <div className="card-pop bg-[#ff7ad9] text-black">
               <h3 className="card-title">No promise</h3>
-              <p className="card-body">This is culture-first. No guarantees, no yield talk, no magic beans.</p>
+              <p className="card-body">Meme culture only. No guarantees, no yield talk, no magic beans.</p>
             </div>
           </div>
         </div>
@@ -142,14 +151,14 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div>
-              <p className="kicker bg-white text-black">Roadmap</p>
+              <p className="kicker bg-white text-black">Cafe Plan</p>
               <h2 className="mt-5 max-w-3xl text-4xl font-black leading-none sm:text-6xl">
-                Brew first. Launch clean. Keep it weird.
+                Brew the meme. Spread the signal. Keep it weird.
               </h2>
             </div>
             <p className="max-w-md text-lg font-bold leading-7">
-              The current page is a launch shell. Contract address, socials, and
-              token details can drop in when they are finalized.
+              The official WakaWaka Coffee page collects the token address, social
+              link, and community story in one place.
             </p>
           </div>
 
@@ -170,25 +179,29 @@ export default function Home() {
       <section id="community" className="bg-white py-16">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_0.9fr] lg:items-center">
           <div>
-            <p className="kicker bg-[#55dd58] text-black">Community</p>
+            <p className="kicker bg-[#55dd58] text-black">Official Links</p>
             <h2 className="mt-5 text-4xl font-black leading-none sm:text-6xl">
-              The cafe is not open yet. The counter is being built.
+              The cafe is open. Follow the green signal.
             </h2>
             <p className="mt-6 max-w-2xl text-xl font-bold leading-8">
-              Add your X, Telegram, Discord, token address, and chart links
-              here when they exist. For now, this page gives WakaWaka a clear
-              identity before the Solana launch.
+              Follow the official X account and verify the Solana token address
+              before interacting with WAKAWAKA anywhere else.
             </p>
           </div>
           <div className="rotate-1 border-[5px] border-black bg-[#55dd58] p-6 shadow-[14px_14px_0_#000]">
             <p className="text-sm font-black uppercase tracking-[0.18em]">
-              launch checklist
+              official checklist
             </p>
             <ul className="mt-5 space-y-4 text-xl font-black">
-              <li>Contract: coming soon</li>
-              <li>Chart: coming soon</li>
-              <li>X / Telegram: coming soon</li>
-              <li>Coffee drops: brewing</li>
+              <li className="break-all">Contract: {tokenAddress}</li>
+              <li>Symbol: WAKAWAKA</li>
+              <li>Chain: Solana</li>
+              <li>
+                Official X:{" "}
+                <a className="underline" href={twitterUrl} target="_blank" rel="noreferrer">
+                  @wakawakacoffee
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -197,7 +210,7 @@ export default function Home() {
       <footer className="border-t-[5px] border-black bg-[#050505] px-4 py-8 text-[#55ff5f] sm:px-6">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 text-sm font-black uppercase tracking-[0.12em] sm:flex-row">
           <p>WakaWaka Coffee</p>
-          <p>wakawaka.coffee - caffeine, memes, solana</p>
+          <p>wakawaka.coffee - WAKAWAKA on solana</p>
         </div>
       </footer>
     </main>
