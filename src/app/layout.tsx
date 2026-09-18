@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.wakawaka.coffee"),
   title: "WakaWaka Coffee | WAKAWAKA",
   description:
-    "Official WakaWaka Coffee site. WAKAWAKA is a caffeinated Solana meme token.",
+    "WakaWaka Coffee hand-roasted coffee menu and the official home of WAKAWAKA on Solana.",
   openGraph: {
     title: "WakaWaka Coffee | WAKAWAKA",
     description:
-      "Official WakaWaka Coffee site. WAKAWAKA is a caffeinated Solana meme token.",
+      "Explore WakaWaka Coffee's hand-roasted coffee menu and the official WAKAWAKA community.",
     url: "https://www.wakawaka.coffee",
     siteName: "WakaWaka Coffee",
     images: [

@@ -105,6 +105,37 @@ a {
   line-height: 1.65;
 }
 
+@utility coffee-card {
+  border: 4px solid #050505;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 9px 9px 0 #050505;
+}
+
+@utility coffee-label {
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgb(5 5 5 / 58%);
+}
+
+@utility coffee-value {
+  margin-top: 0.2rem;
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+@utility flavor-chip {
+  border: 2px solid #050505;
+  border-radius: 999px;
+  background: #ffffff;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 900;
+  box-shadow: 2px 2px 0 #050505;
+}
+
 @utility pop-hover {
   &:hover {
     transform: translate(2px, 2px);

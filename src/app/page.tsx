@@ -23,6 +23,81 @@ const tokenSteps = [
 
 const vibes = ["coffee", "solana", "meme", "wakawaka", "community"];
 
+const roastedBeans = [
+  {
+    name: "Lem Kaffa 瑰夏",
+    origin: "埃塞俄比亚",
+    region: "Lem Kaffa",
+    grade: "AA级",
+    altitude: "1800–2200m",
+    variety: "瑰夏",
+    process: "日晒",
+    roast: "浅 / 浅中",
+    flavors: ["佛手柑", "甜橙", "绿茶", "低酸高甜"],
+    price: 88,
+  },
+  {
+    name: "G1 绿标瑰夏",
+    origin: "埃塞俄比亚",
+    region: "Geisha Village · Dimma 053",
+    grade: "G1绿标",
+    altitude: "1966–2019m",
+    variety: "Illubabor Forest 1974",
+    process: "水洗",
+    roast: "浅 / 浅中",
+    flavors: ["花香", "红苹果", "蜜橘", "果干", "风干芒果", "焦糖"],
+    price: 78,
+  },
+  {
+    name: "花魁王",
+    origin: "埃塞俄比亚",
+    region: "Guji · Hambella · Buku Abel",
+    grade: "G1",
+    altitude: "2280m",
+    variety: "Heirloom 原生品种",
+    process: "水洗",
+    roast: "浅 / 浅中",
+    flavors: ["茉莉花", "香水柠檬", "柑橘", "雪梨汁"],
+    price: 68,
+  },
+  {
+    name: "GUJI",
+    origin: "埃塞俄比亚",
+    region: "Guji",
+    grade: "G2",
+    altitude: "1700–2000m",
+    variety: "Heirloom 原生品种",
+    process: "日晒",
+    roast: "浅 / 浅中",
+    flavors: ["柑橘", "奶油葡萄", "莓果"],
+    price: 58,
+  },
+  {
+    name: "黄波旁 · 圣保罗",
+    origin: "巴西 · 圣保罗皇后庄园",
+    region: "São Paulo",
+    grade: "NY.2",
+    altitude: "900–1200m",
+    variety: "黄波旁",
+    process: "日晒",
+    roast: "中 / 中深",
+    flavors: ["核桃", "杏仁", "黄油", "牛奶巧克力"],
+    price: 58,
+  },
+  {
+    name: "黄波旁 · Mogiana",
+    origin: "巴西 · Mogiana皇后庄园",
+    region: "Mogiana",
+    grade: "NY.2",
+    altitude: "1200–1400m",
+    variety: "黄波旁",
+    process: "日晒",
+    roast: "中 / 中深",
+    flavors: ["坚果", "香草", "巧克力"],
+    price: 58,
+  },
+];
+
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#55dd58] text-[#050505]">
@@ -35,6 +110,9 @@ export default function Home() {
             WakaWaka
           </a>
           <div className="hidden items-center gap-3 text-sm font-black uppercase md:flex">
+            <a className="nav-chip pop-hover" href="#beans">
+              熟豆价目
+            </a>
             <a className="nav-chip pop-hover" href="#token">
               Token
             </a>
@@ -115,6 +193,93 @@ export default function Home() {
               official token: WAKAWAKA on Solana
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="beans" className="scroll-mt-16 border-t-[5px] border-black bg-[#fff8e8] py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          <div className="grid gap-6 lg:grid-cols-[1fr_0.7fr] lg:items-end">
+            <div>
+              <p className="kicker bg-[#ff7ad9] text-black">Hand Roasted Coffee</p>
+              <h2 className="mt-5 max-w-4xl text-4xl font-black leading-none sm:text-6xl">
+                本期手工熟豆
+                <span className="mt-2 block text-[#24952c]">一锅一锅，手网直火。</span>
+              </h2>
+            </div>
+            <div className="border-l-[6px] border-black pl-5 text-lg font-bold leading-7">
+              <p>每款均为小批量手工烘焙，提供浅至中深不同烘焙度。</p>
+              <p className="mt-2 text-sm font-black uppercase tracking-[0.12em]">
+                规格统一为 100g · 售价以本页为准
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            {roastedBeans.map((bean, index) => (
+              <article
+                className={`coffee-card ${index % 2 === 0 ? "bg-white" : "bg-[#f5ff38]"}`}
+                key={`${bean.name}-${bean.region}`}
+              >
+                <div className="flex items-start justify-between gap-4 border-b-[3px] border-black pb-5">
+                  <div>
+                    <p className="text-xs font-black uppercase tracking-[0.16em] text-black/60">
+                      No. {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-2 text-2xl font-black leading-tight">{bean.name}</h3>
+                    <p className="mt-1 text-sm font-bold">{bean.region}</p>
+                  </div>
+                  <div className="shrink-0 rotate-2 border-[3px] border-black bg-[#55dd58] px-3 py-2 text-center shadow-[4px_4px_0_#000]">
+                    <p className="text-2xl font-black leading-none">¥{bean.price}</p>
+                    <p className="mt-1 text-[0.65rem] font-black uppercase tracking-wider">100g</p>
+                  </div>
+                </div>
+
+                <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
+                  <div>
+                    <dt className="coffee-label">产地</dt>
+                    <dd className="coffee-value">{bean.origin}</dd>
+                  </div>
+                  <div>
+                    <dt className="coffee-label">等级</dt>
+                    <dd className="coffee-value">{bean.grade}</dd>
+                  </div>
+                  <div>
+                    <dt className="coffee-label">种植海拔</dt>
+                    <dd className="coffee-value">{bean.altitude}</dd>
+                  </div>
+                  <div>
+                    <dt className="coffee-label">处理方式</dt>
+                    <dd className="coffee-value">{bean.process}</dd>
+                  </div>
+                  <div className="col-span-2">
+                    <dt className="coffee-label">豆种</dt>
+                    <dd className="coffee-value">{bean.variety}</dd>
+                  </div>
+                  <div>
+                    <dt className="coffee-label">烘焙方式</dt>
+                    <dd className="coffee-value">手网直火</dd>
+                  </div>
+                  <div>
+                    <dt className="coffee-label">烘焙度</dt>
+                    <dd className="coffee-value">{bean.roast}</dd>
+                  </div>
+                </dl>
+
+                <div className="mt-5 border-t-[3px] border-black pt-5">
+                  <p className="coffee-label">风味</p>
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {bean.flavors.map((flavor) => (
+                      <span className="flavor-chip" key={flavor}>{flavor}</span>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <p className="mt-10 text-center text-sm font-black">
+            手工烘焙存在细微批次差异；风味描述为冲煮参考，实际表现会随研磨、水温与萃取方式变化。
+          </p>
         </div>
       </section>
 
