@@ -25,75 +25,75 @@ const vibes = ["coffee", "solana", "meme", "wakawaka", "community"];
 
 const roastedBeans = [
   {
-    name: "Lem Kaffa 瑰夏",
-    origin: "埃塞俄比亚",
+    name: "Lem Kaffa Geisha",
+    origin: "Ethiopia",
     region: "Lem Kaffa",
-    grade: "AA级",
+    grade: "AA",
     altitude: "1800–2200m",
-    variety: "瑰夏",
-    process: "日晒",
-    roast: "浅 / 浅中",
-    flavors: ["佛手柑", "甜橙", "绿茶", "低酸高甜"],
+    variety: "Geisha",
+    process: "Natural",
+    roast: "Light / Light-Medium",
+    flavors: ["Bergamot", "Sweet Orange", "Green Tea", "Low Acidity · High Sweetness"],
     price: 88,
   },
   {
-    name: "G1 绿标瑰夏",
-    origin: "埃塞俄比亚",
+    name: "G1 Green Label Geisha",
+    origin: "Ethiopia",
     region: "Geisha Village · Dimma 053",
-    grade: "G1绿标",
+    grade: "G1 Green Label",
     altitude: "1966–2019m",
     variety: "Illubabor Forest 1974",
-    process: "水洗",
-    roast: "浅 / 浅中",
-    flavors: ["花香", "红苹果", "蜜橘", "果干", "风干芒果", "焦糖"],
+    process: "Washed",
+    roast: "Light / Light-Medium",
+    flavors: ["Floral", "Red Apple", "Mandarin", "Dried Fruit", "Dried Mango", "Caramel"],
     price: 78,
   },
   {
-    name: "花魁王",
-    origin: "埃塞俄比亚",
+    name: "Huakui King",
+    origin: "Ethiopia",
     region: "Guji · Hambella · Buku Abel",
     grade: "G1",
     altitude: "2280m",
-    variety: "Heirloom 原生品种",
-    process: "水洗",
-    roast: "浅 / 浅中",
-    flavors: ["茉莉花", "香水柠檬", "柑橘", "雪梨汁"],
+    variety: "Heirloom",
+    process: "Washed",
+    roast: "Light / Light-Medium",
+    flavors: ["Jasmine", "Aromatic Lemon", "Citrus", "Pear Juice"],
     price: 68,
   },
   {
     name: "GUJI",
-    origin: "埃塞俄比亚",
+    origin: "Ethiopia",
     region: "Guji",
     grade: "G2",
     altitude: "1700–2000m",
-    variety: "Heirloom 原生品种",
-    process: "日晒",
-    roast: "浅 / 浅中",
-    flavors: ["柑橘", "奶油葡萄", "莓果"],
+    variety: "Heirloom",
+    process: "Natural",
+    roast: "Light / Light-Medium",
+    flavors: ["Citrus", "Creamy Grape", "Berries"],
     price: 58,
   },
   {
-    name: "黄波旁 · 圣保罗",
-    origin: "巴西 · 圣保罗皇后庄园",
+    name: "Yellow Bourbon · São Paulo",
+    origin: "Brazil · Queen Estate",
     region: "São Paulo",
     grade: "NY.2",
     altitude: "900–1200m",
-    variety: "黄波旁",
-    process: "日晒",
-    roast: "中 / 中深",
-    flavors: ["核桃", "杏仁", "黄油", "牛奶巧克力"],
+    variety: "Yellow Bourbon",
+    process: "Natural",
+    roast: "Medium / Medium-Dark",
+    flavors: ["Walnut", "Almond", "Butter", "Milk Chocolate"],
     price: 58,
   },
   {
-    name: "黄波旁 · Mogiana",
-    origin: "巴西 · Mogiana皇后庄园",
+    name: "Yellow Bourbon · Mogiana",
+    origin: "Brazil · Queen Estate",
     region: "Mogiana",
     grade: "NY.2",
     altitude: "1200–1400m",
-    variety: "黄波旁",
-    process: "日晒",
-    roast: "中 / 中深",
-    flavors: ["坚果", "香草", "巧克力"],
+    variety: "Yellow Bourbon",
+    process: "Natural",
+    roast: "Medium / Medium-Dark",
+    flavors: ["Nuts", "Vanilla", "Chocolate"],
     price: 58,
   },
 ];
@@ -111,7 +111,7 @@ export default function Home() {
           </a>
           <div className="hidden items-center gap-3 text-sm font-black uppercase md:flex">
             <a className="nav-chip pop-hover" href="#beans">
-              熟豆价目
+              Roasted Beans
             </a>
             <a className="nav-chip pop-hover" href="#token">
               Token
@@ -202,14 +202,14 @@ export default function Home() {
             <div>
               <p className="kicker bg-[#ff7ad9] text-black">Hand Roasted Coffee</p>
               <h2 className="mt-5 max-w-4xl text-4xl font-black leading-none sm:text-6xl">
-                本期手工熟豆
-                <span className="mt-2 block text-[#24952c]">一锅一锅，手网直火。</span>
+                Freshly hand-roasted beans.
+                <span className="mt-2 block text-[#24952c]">Small batches. Direct flame.</span>
               </h2>
             </div>
             <div className="border-l-[6px] border-black pl-5 text-lg font-bold leading-7">
-              <p>每款均为小批量手工烘焙，提供浅至中深不同烘焙度。</p>
+              <p>Every coffee is roasted by hand in small batches, from light to medium-dark.</p>
               <p className="mt-2 text-sm font-black uppercase tracking-[0.12em]">
-                规格统一为 100g · 售价以本页为准
+                All bags 100g · Current prices shown below
               </p>
             </div>
           </div>
@@ -236,37 +236,37 @@ export default function Home() {
 
                 <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
                   <div>
-                    <dt className="coffee-label">产地</dt>
+                    <dt className="coffee-label">Origin</dt>
                     <dd className="coffee-value">{bean.origin}</dd>
                   </div>
                   <div>
-                    <dt className="coffee-label">等级</dt>
+                    <dt className="coffee-label">Grade</dt>
                     <dd className="coffee-value">{bean.grade}</dd>
                   </div>
                   <div>
-                    <dt className="coffee-label">种植海拔</dt>
+                    <dt className="coffee-label">Altitude</dt>
                     <dd className="coffee-value">{bean.altitude}</dd>
                   </div>
                   <div>
-                    <dt className="coffee-label">处理方式</dt>
+                    <dt className="coffee-label">Process</dt>
                     <dd className="coffee-value">{bean.process}</dd>
                   </div>
                   <div className="col-span-2">
-                    <dt className="coffee-label">豆种</dt>
+                    <dt className="coffee-label">Variety</dt>
                     <dd className="coffee-value">{bean.variety}</dd>
                   </div>
                   <div>
-                    <dt className="coffee-label">烘焙方式</dt>
-                    <dd className="coffee-value">手网直火</dd>
+                    <dt className="coffee-label">Roasting Method</dt>
+                    <dd className="coffee-value">Hand-Net · Direct Flame</dd>
                   </div>
                   <div>
-                    <dt className="coffee-label">烘焙度</dt>
+                    <dt className="coffee-label">Roast Level</dt>
                     <dd className="coffee-value">{bean.roast}</dd>
                   </div>
                 </dl>
 
                 <div className="mt-5 border-t-[3px] border-black pt-5">
-                  <p className="coffee-label">风味</p>
+                  <p className="coffee-label">Tasting Notes</p>
                   <div className="mt-2 flex flex-wrap gap-2">
                     {bean.flavors.map((flavor) => (
                       <span className="flavor-chip" key={flavor}>{flavor}</span>
@@ -278,7 +278,7 @@ export default function Home() {
           </div>
 
           <p className="mt-10 text-center text-sm font-black">
-            手工烘焙存在细微批次差异；风味描述为冲煮参考，实际表现会随研磨、水温与萃取方式变化。
+            Small-batch roasting creates subtle variations. Tasting notes may shift with grind, water temperature, and brewing method.
           </p>
         </div>
       </section>
